@@ -1,0 +1,52 @@
+name: alb
+label_name: "ALB"
+ref_x_thaao: t
+ref_x_hyso:
+min: 0
+max: 1
+res_min: -0.5
+res_max: 0.5
+uom: ""
+bin_size: 0.01
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: ""
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: ""
+c2:
+  fn: ""
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: ""
+e5:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  time_res: "1min"
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+

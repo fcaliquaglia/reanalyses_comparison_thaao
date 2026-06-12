@@ -1,0 +1,56 @@
+name: temp
+label_name: "T"
+ref_x_thaao: t
+ref_x_hyso: h
+min: -40
+max: 20
+res_min: -15
+res_max: 15
+uom: "[°C]"
+bin_size: 0.5
+comps:
+  - c1
+  - c2
+  - e5
+  - t2
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: "thaao_c1_2m_temperature_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "t2m"
+c2:
+  fn: "thaao_c2_2m_temperature_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "t2m"
+e5:
+  fn: "thaao_e5_2m_temperature_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "t2m"
+t:
+  fn: "Meteo_weekly_all"
+  column: "AirTK"
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: "AWS_THAAO_"
+  column: "AirTC"
+  data: ""
+  data_res: ""
+h:
+  fn: "2_2_Temperatura_MED"
+  column: ""
+  data: ""
+  data_res: ""

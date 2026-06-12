@@ -1,0 +1,51 @@
+name: orog
+label_name: "Orography"
+ref_x_thaao: t
+ref_x_hyso: h
+min: 0
+max: 50
+res_min: -50
+res_max: 50
+uom: "[m]"
+bin_size: 10
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - c2
+  - e5
+c1:
+  fn: "thaao_c1_orography_"
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: "orog"
+c2:
+  fn: "thaao_c2_orography_"
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: "orog"
+e5:
+  fn: "thaao_e5_geopotential_"
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: "z"
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+h:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""

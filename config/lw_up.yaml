@@ -1,0 +1,51 @@
+name: lw_up
+label_name: "ULI"
+ref_x_thaao: t
+ref_x_hyso:
+min: 150
+max: 450
+res_min: -20
+res_max: 20
+uom: "[W/m²]"
+bin_size: 2
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+c2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+e5:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+t:
+  fn: "THAAO_combined_"
+  column: "IRR_LW"
+  data: ""
+  data_res: ""
+  time_res: "1min"
+t1:
+  fn: ""
+  column: 2
+  data: ""
+  data_res: ""
+t2:
+  fn: ""
+  column: 2
+  data: ""
+  data_res: ""

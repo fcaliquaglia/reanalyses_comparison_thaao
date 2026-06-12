@@ -1,0 +1,51 @@
+name: sw_down
+label_name: "DSI"
+ref_x_thaao: t
+ref_x_hyso:
+min: 0
+max: 750
+res_min: -20
+res_max: 20
+uom: "[W/m²]"
+bin_size: 5
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: "thaao_c1_surface_solar_radiation_downwards_"
+  column: 4
+  data: ""
+  data_res: ""
+  var_name: "ssrd"
+c2:
+  fn: "thaao_c2_surface_solar_radiation_downwards_"
+  column: 4
+  data: ""
+  data_res: ""
+  var_name: "ssrd"
+e5:
+  fn: "thaao_e5_surface_solar_radiation_downwards_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "ssrd"
+t:
+  fn: ""
+  column: "SW"
+  data: ""
+  data_res: ""
+  time_res: "1min"
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""

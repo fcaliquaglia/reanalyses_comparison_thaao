@@ -1,0 +1,56 @@
+name: rh
+label_name: "RH"
+ref_x_thaao: t
+ref_x_hyso: h
+min: 20
+max: 100
+res_min: -30
+res_max: 30
+uom: "[%]"
+bin_size: 1
+comps:
+  - c1
+  - c2
+  - e5
+  - t2
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: "thaao_c1_2m_relative_humidity_"
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: "r2"
+c2:
+  fn: "thaao_c2_2m_relative_humidity_"
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: "r2"
+e5:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+t:
+  fn: "Meteo_weekly_all"
+  column: "RH_%"
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: "AWS_THAAO_"
+  column: "RH"
+  data: ""
+  data_res: ""
+h:
+  fn: "3_2_Umidita_MED"
+  column: ""
+  data: ""
+  data_res: ""

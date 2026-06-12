@@ -1,0 +1,55 @@
+name: windv
+label_name: "WIND-V"
+ref_x_thaao: t2
+ref_x_hyso: h
+min: -20
+max: 20
+res_min: -15
+res_max: 15
+uom: "[m/s]"
+bin_size: 0.5
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+c2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+e5:
+  fn: "thaao_e5_10m_v_component_of_wind_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "v10"
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: "AWS_THAAO_"
+  column: ""
+  data: ""
+  data_res: ""
+h:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""

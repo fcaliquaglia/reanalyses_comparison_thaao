@@ -1,0 +1,55 @@
+name: winds
+label_name: "WS"
+ref_x_thaao: t2
+ref_x_hyso: h
+min: 0
+max: 30
+res_min: -10
+res_max: 10
+uom: "[m/s]"
+bin_size: 0.2
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: "thaao_c1_10m_wind_speed_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "si10"
+c2:
+  fn: "thaao_c2_10m_wind_speed_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "si10"
+e5:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: "AWS_THAAO_"
+  column: "WS_aws"
+  data: ""
+  data_res: ""
+h:
+  fn: "5_2_Velocita_Vento_MED"
+  column: ""
+  data: ""
+  data_res: ""

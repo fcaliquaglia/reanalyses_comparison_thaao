@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+.vscode/
+.spyproject/
+*.ini
+
+# Data files — do not commit raw or processed data
+*.nc
+*.tif
+*.parquet
+*.csv
+*.dat
+*.hdf5
+*.h5
+
+# Output figures
+*.png
+*.pdf
+*.eps
+
+# Rendered docs (local exports)
+README.html
+README_files/
+
+# macOS
+.DS_Store

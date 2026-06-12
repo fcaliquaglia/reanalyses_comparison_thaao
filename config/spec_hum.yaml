@@ -1,0 +1,56 @@
+name: spec_hum
+label_name: "q"
+ref_x_thaao: t
+ref_x_hyso: h
+min: 0
+max: 10
+res_min: -10
+res_max: 10
+uom: "[g/kg]"
+bin_size: 0.05
+comps:
+  - c1
+  - c2
+  - e5
+  - t2
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+c2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+e5:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+h:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""

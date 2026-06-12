@@ -1,0 +1,17 @@
+name: reanalysis_thaao
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python>=3.10
+  - numpy
+  - pandas
+  - xarray
+  - matplotlib
+  - metpy
+  - scipy
+  - scikit-learn
+  - pyyaml
+  - pip
+  - pip:
+    - julian

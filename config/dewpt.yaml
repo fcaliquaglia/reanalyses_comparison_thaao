@@ -1,0 +1,49 @@
+name: dewpt
+label_name: "TDEW"
+ref_x_thaao: t
+ref_x_hyso: h
+min: ""
+max: ""
+res_min: ""
+res_max: ""
+uom: "[°C]"
+comps: []
+bin_size: null
+c1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+c2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+e5:
+  fn: "thaao_e5_2m_dewpoint_temperature_"
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: "d2m"
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+h:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""

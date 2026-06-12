@@ -1,0 +1,56 @@
+name: surf_pres
+label_name: "PRESS"
+ref_x_thaao: t
+ref_x_hyso: h
+min: 900
+max: 1050
+res_min: -10
+res_max: 10
+uom: "[hPa]"
+bin_size: 0.2
+comps:
+  - c1
+  - c2
+  - e5
+  - t2
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: "thaao_c1_surface_pressure_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "sp"
+c2:
+  fn: "thaao_c2_surface_pressure_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "sp"
+e5:
+  fn: "thaao_e5_surface_pressure_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "sp"
+t:
+  fn: "Meteo_weekly_all"
+  column: "BP_hPa"
+  data: ""
+  data_res: ""
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t2:
+  fn: "AWS_THAAO_"
+  column: "BP_mbar"
+  data: ""
+  data_res: ""
+h:
+  fn: "4_2_Pressione_MED"
+  column: ""
+  data: ""
+  data_res: ""

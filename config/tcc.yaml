@@ -1,0 +1,53 @@
+name: tcc
+label_name: "TCC"
+ref_x_thaao: t
+ref_x_hyso:
+min: 0
+max: 9
+res_min: -9
+res_max: 9
+uom: "[%]"
+bin_size: 1
+comps:
+  - c1
+  - c2
+  - e5
+plot_comps:
+  - c1
+  - e5
+c1:
+  fn: "thaao_c1_total_cloud_cover_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "tcc"
+c2:
+  fn: "thaao_c2_total_cloud_cover_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "tcc"
+e5:
+  fn: "thaao_e5_total_cloud_cover_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "tcc"
+t:
+  fn: "_Thule_CHM190147_000_0010cloud"
+  column: "TCC[okt]"
+  data: ""
+  data_res: ""
+  var_name: "tcc"
+t1:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""
+t2:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+  var_name: ""

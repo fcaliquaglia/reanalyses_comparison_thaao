@@ -1,0 +1,48 @@
+name: iwv
+label_name: "IWV"
+ref_x_thaao: t
+ref_x_hyso:
+min: 0
+max: 20
+res_min: -5
+res_max: 5
+uom: "[mm]"
+bin_size: 0.1
+comps:
+  - c1
+  - c2
+  - e5
+  - t1
+plot_comps:
+  - c1
+  - e5
+  - t1
+c1:
+  fn: "thaao_c1_total_column_integrated_water_vapour_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "tciwv"
+c2:
+  fn: "thaao_c2_total_column_integrated_water_vapour_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "tciwv"
+e5:
+  fn: "thaao_e5_total_column_water_vapour_"
+  column: 2
+  data: ""
+  data_res: ""
+  var_name: "tcwv"
+t:
+  fn: ""
+  column: ""
+  data: ""
+  data_res: ""
+t1:
+  fn: "23032026_QC_IWV_15_min_2016_2024_STD_09_RF_BACK_20min.DAT"
+  column: "IWV"
+  data: ""
+  data_res: ""
+  time_res: "15min"
